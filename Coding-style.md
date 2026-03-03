@@ -2,6 +2,7 @@
 - May emulate classes using C structs.
 - One  folder per function/class.
 - Write Doxygen-compatable docstrings.
+- Write them inside the `.h`-file.
 - Use `snake_case` for everything.
 
 ```C
